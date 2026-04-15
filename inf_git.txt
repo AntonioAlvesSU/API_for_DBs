@@ -1,0 +1,75 @@
+
+1. Instalar o Git (se ainda não tiver)
+
+Baixe em: Git
+Depois abra o CMD / PowerShell / Terminal
+
+📁 2. Ir até a pasta do seu projeto
+cd caminho/da/sua/pasta
+
+Exemplo:
+
+cd C:\Users\antonio\meu_projeto
+🔧 3. Inicializar o repositório
+git init
+➕ 4. Adicionar o arquivo
+
+Para adicionar tudo:
+
+git add .
+
+Ou só um arquivo:
+
+git add nome_do_arquivo.py
+💾 5. Fazer o commit
+git commit -m "primeiro commit"
+🌐 6. Conectar ao GitHub
+
+Crie um repositório no GitHub
+
+Depois copie a URL e rode:
+
+git remote add origin https://github.com/seu-usuario/seu-repo.git
+⬆️ 7. Enviar (push)
+git branch -M main
+git push -u origin main
+⚠️ Possíveis erros comuns
+❌ “authentication failed” → precisa usar token (não senha)
+❌ “repository not found” → URL errada
+❌ “git não reconhecido” → Git não instalado ou não está no PATH
+💡 Alternativa (mais fácil)
+
+Você pode usar o GitHub Desktop:
+
+Interface gráfica
+Só arrastar arquivo e clicar em “commit” + “push”
+
+=================
+…or create a new repository on the command line
+echo "# API_for_DBs" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/AntonioAlvesSU/API_for_DBs.git
+git push -u origin main
+…or push an existing repository from the command line
+git remote add origin https://github.com/AntonioAlvesSU/API_for_DBs.git
+git branch -M main
+git push -u origin main
+===============
+…or create a new repository on the command line
+echo "# Infor_Txts_geral" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/AntonioAlvesSU/Infor_Txts_geral.git
+git push -u origin main
+…or push an existing repository from the command line
+git remote add origin https://github.com/AntonioAlvesSU/Infor_Txts_geral.git
+git branch -M main
+git push -u origin main
+==========================
+AntonioAlvesSU
+suegut@2110

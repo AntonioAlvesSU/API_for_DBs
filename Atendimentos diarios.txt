@@ -1,0 +1,340 @@
+SELECT grid, * from empresa
+SELECT  grid, situacao, * from cheque c WHERE c.numero='1564' AND empresa=11352637 AND valor=789.46
+--SELECT grid, * FROM empresa  WHERE codigo=8
+--UPDATE cheque  SET situacao='9' WHERE empresa='11352637' AND valor='789.46' AND numero='1564' 
+
+SELECT * FROM 
+situação estar com gerente
+1564
+789.46
+2.1.5.12
+empresa: 8
+aguardando compessação 
+
+select * from cheque_situacao
+
+397699
+
+SELECT  grid, * from cheque where numero IN (139013,139020) and empresa='10828'
+
+update movto set valor = '1206.75' where grid in (4348838799)
+
+SELECT valor,grid, * FROM movto WHERE grid = ' 4348838799'
+
+                                                                                                                                                                 
+and situacao = 11
+
+17220887801
+
+commit
+
+select codigo from conta where (((codigo='1.1.2' or codigo like '1.1.2.%') 
+and lancar and not codigo in (select conta from empresa_conta where empresa!='10828'
+ and (conta='1.1.2' or conta like '1.1.2.%')) and lancar) or codigo = '1.1.2.2')
+ 
+ 
+SELECT  * FROM movto WHERE grid = '
+8641013291'
+
+
+ delete FROM movto WHERE grid =
+8641013291
+PDATE movto SET valor ='584.00' where grid =8641056123
+
+antes :
+504.032,263
+depois:
+504.044,143
+diferença :
+11:88
+================================
+026-04-09 05:53:39: AS 12892: INFO: ASKEY Serial: IMLM-FAJN-LJNH-FNBI
+2026-04-09 05:53:39: AS 12892: INFO: ASKEY Nome..: POSTO ART LTDA - EPP
+2026-04-09 05:53:39: AS 12892: INFO: ASKEY CNPJ..: 38.506.820/0001-22
+C:\autosystem\paf.exe\lzt\lztgtk.py:9840: Warning: g_value_get_int: asse
+============
+Nelio Paulo
+Nota danfe não emite no caixa
+Sol Nascente
+06089166000102
+31 997564522
+Solnascente@redevaleverde.com.br
+ID 217 252 530
+Senha sv929p
+=======================
+Sandra
+Serena norte:
+cadastro cartões IDF:
+
+B32809EE5E0B41DD
+B32809EE5E0B4221
+B32809EE5E0B7156
+=========
+Ijaci
+3538431756
+Posto tunel ijaci
+07:55
+
+15 362 541 0002 18
+07:56
+
+Abastecimento não aparece no computador
+Cliente:
+Posto Tunel - Ijaci
+
+Organização:
+5 - POSTO TUNEL - IJACI - 078600
+
+Email:
+rtu.ijaci@informinas.com.br
+
+Telefone:
+(35)3843-1756
+
+protocolo 202.604.179.693-4
+1260423174519000191550010006675331024469349
+31260423174519000191550010006675331024469349
+
+667533
+mlid 4482138922
+01/04/2026
+30/04/2026
+==============
+asmatriz.dangelis.com.br
+asdangelis1.dangelis.com.br
+asdangelis2.dangelis.com.br
+asrestdg2.dangelis.com.br
+
+select lancto,* from nota_fiscal_produto where nota_fiscal = 4482551600;
+
+
+
+update nota_fiscal_produto  set lancto = -1 where nota_fiscal = 8707313057;
+============
+Restaurante veredas
+pinpad com defeito
+Solicitante : luiz Fernando Pereira de lima
+Motivo contato : cartão  nao está passando quando insere , somente aproximação na tef .
+
+CNPJ:05677193000133
+Telefone : 38998293526
+E-mail: Luisfernandok101@gmail.com
+
+Team viewer
+Id:1 066 949 297
+Senha : vfufpv5q
+
+obrigado , teste realizado pelo operador de caixa ok.
+=======================
+33984039803
+regra de preço
+================
+
+Isabela 
+Integração sistema Linx e Cartões Rede frota
+Posto Novo Rio Ltda 18.935.742/0001-74 
+(35) 99233.0311 
+fiscal@postonovorio.com.br
+
+2026-04-10 08:23:03: AS 3888: INFO: ASKEY CNPJ..: 18.935.742/0001-74
+
+Informar que esses dados são as credenciais para ativação.
+
+POSTO NOVO RIO LTDA - CNPJ: 18935742000174
+Usuário: posto-novo-rio-ltda
+Senha: 1b59870e-0ed4-4583-88ea-66e05aa98486
+código estabelecimento: 4803
+
+URL:  https://api.redefrota.com.br/integracao-recolha-api
+
+forma de pagamento
+421
+Bom dia!
+Tudo bem contigo?
+Flávio Prada - Projeto Integração Postos Parceiros Rede Frota.
+
+No Rede Frota, sou o responsável pela parte comercial direcionada a integração com nossos Postos Parceiros. A integração entre o Sistema Linx e Rede Frota para recolha da nota fiscal está pronta, o custo da integração foi absorvido totalmente por nós e precisamos apenas parametrizar a comunicação dentro do Linx.
+
+Em conversa com a Fernanda, ela solicitou meu contato com vc para a abertura de um chamado junto ao Francis para seguir com a integração.
+13:04
+
+Informar que esses dados são as credenciais para ativação.
+
+POSTO NOVO RIO LTDA - CNPJ: 18935742000174
+Usuário: posto-novo-rio-ltda
+Senha: 1b59870e-0ed4-4583-88ea-66e05aa98486
+código estabelecimento: 4803
+
+URL:  https://api.redefrota.com.br/integracao-recolha-api
+13:04
+
+Parametrização Linx - Integracao Recolha de notas_1775837080213.pdf
+4 páginas
+
+Essas são as instruções para a configuração. Incluir a informação que no campo Autenticação informar a segunda opção: Bearer.
+==============
+cristo redentor
+william 
+concentrador parado
+33984039803
+============
+posto mamore
+relatorio de exportação de notas no periodo
+=============
+npm error Tracker "idealTree" already exists
+npm error A complete log of this run can be found in: /root/.npm/_logs/2026-04-10T19_37_31_008Z-debug-0.log
+==========
+Erielton
+38 9 99864080
+encerrante: 3316259,53
+553394
+encerrante: 3316536,52
+553559
+encerrante: 3316569,21
+553603
+encerrante: 3316617,85
+553623
+10/04/
+3.316.249,810
+
+2026-04-13 06:21:30: AS 724: INFO: ASKEY Serial: LDMG-GGQK-RHHK-HOJN
+2026-04-13 06:21:30: AS 724: INFO: ASKEY Nome..: RIO MAR POSTO E RESTAURANTE LTDA
+2026-04-13 06:21:30: AS 724: INFO: ASKEY CNPJ..: 44.179.148/0001-00
+===========
+Cliente: 796 ROQUE EDSON DA SILVA SOUZA ME
+o primeiro abastecimento demora em media 05:00 minutos
+o segundo é rapido pra mesma empresa
+mas o terceiro a demora volta acontecer
+isso pra mesma empresa.
+este cliente possui pendencia financeira
+tem um tempo consideravel
+cheque voltado.
+
+
+root@srv-rvv-rodochaves:~# sudo smartctl -a /dev/sda | grep Rotation
+Rotation Rate:    7200 rpm
+root@srv-rvv-rodochaves:~#
+
+
+root@srv-rvv-rodochaves:~# cat /sys/block/sda/queue/rotational
+1 HDD sata
+
+Vaccum
+Zerar o cadstro deste cliente
+======
+situação estar com gerente
+1564
+789.46
+2.1.5.12
+empresa: 8
+aguardando compessação 
+======
+-67,683
+===========
+Rafael
+troca de impressora
+35 32226633
+Xingu do santana
+2026-04-13 05:57:00: AS 5112: INFO: ASKEY CNPJ..: 13.225.821/0002-59
+===============
+janauba
+encerrantes
+2.546.818,177
+bicos 8 e 9
+Leonardo
+=====================
+43028095 child
+43028095
+=========================
+55279669 grid
+===========
+
+Solicitante: Gabriela
+Motivo do contato: Conciliador com problema
+Nome Fantasia: JOAO PAULO NUNES DE FREITAS - ME
+CNPJ: 05.677.193/0001-33
+Telefone: 37 99977-2792
+E-mail: conciliacaobancariacaxuxa@gmail.com
+
+
+
+================
+# Empresa....: POSTO TREVINHO LTDA
+# CNPJ.......: 19.991.355/0001-18
+# UF.........: MG
+# TAG........: 
+# Nr Serie...: GKMN-JPSH-NFML-RQMN
+# Estacao....: PDV-2
+# Versao key.: 2.0
+
+TALITA
+CADASTRO DE CARTÕES RFID
+38988455466
+=================
+2026-04-14 00:12:30: ECF: DEBUG: Fechando device
+2026-04-14 00:12:37: AS 348492: INFO: Modulo caixa finalizado
+2026-04-14 00:12:43: AS 383516: INFO: AutoSystem PRO versao 3.3.1.212.6
+2026-04-14 00:12:43: AS 383516: INFO: Gerado em: 26/02/2026 17:48:00
+2026-04-14 00:12:43: AS 383516: INFO: Nome da estacao: 'DESKTOP-IAPISB2.WORKGROUP'
+Ultima renovacao da chave de ativacao retornou falha.
+
+31999703528
+Erica
+========================
+198482330022 - cnpj
+0030000028499400 -  CE
+
+
+==================
+Renato 
+vendas demorando cair na tela
+ijaci
+tunel lavras
+cbc06
+35 9 8467 8733
+ ano - me - dia -hora
+a automação esta sem suporte do fabricante desde 2011
+======
+Emilia pica-pau
+Cartões IDF:
+132 - B32809EEEEE273CE
+133 - B32809EEEEE28BD5
+134 - B32809EEEEE290FE
+135 - B32809EEEEE2F2BC
+136 - B32809EEEEE27376 
+
+===========
+identifid
+033984039803
+Rian
+33998683223
+2026-04-15 00:02:41: AS 8880: INFO: ASKEY CNPJ..: 28.157.925/0001-60
+==================
+48332
+247371
+63183 cliente
+==============
+1402861891 
+165
+12/04/2026
+11:40
+bico 02
+80,07
+
+1406498927
+15/04/2026
+08:05
+================
+Tunel Lavras
+35984676463
+fabiana
+criar deposito de estoque
+==============
+
+Host: localhost
+Port: 1521
+Service Name: XEPDB1
+User: system
+Password: Oracle123
+
+'''password="Oracle123",'''

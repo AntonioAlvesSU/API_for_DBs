@@ -1,0 +1,91 @@
+*Solicitante:
+Motivo do contato:
+CNPJ:
+Telefone:
+=============
+update abastecimento set preco_unit = '5.79', quantidade = '21.536', valor = '124.69' where codigo = 959679
+===========
+Segue login do team viewer
+
+Login
+suporte.05@informinas.com.br
+
+Senha padrão: 
+sup@2026#Informg
+===============
+senha postgres geral: #informg@1991#
+
+senha postgres caxuxa: #rcx@2024#informg#
+=================
+https://drive.google.com/drive/folders/17JNgUPCZmuWiV_e51Fpj_akgE7A68QYf
+Google Drive
+===============
+http://informinas.dyndns.org:21114/static/index.html#/devices
+http://201.16.160.5:21114/static/index.html
+===============
+https://discord.gg/uQQ2ygR8Z
+
+https://webmail.informinas.com.br/
+
+Criado suporte.08@informinas.com.br para logar no Teamviewer
+Senha: sup@2026#Informg
+
+E-mail: antonio.augusto@informinas.com.br
+Senha: sup@2026#Informg
+
+ Fs Cloud: antonio.augusto@informinas.com.br
+Senha: sup@2026#Informg
+
+Intranet
+
+http://intranet.lzt.com.br/
+
+usuário: ivan.guiraldelli
+senha: #1991#Informg#
+
+Tom Ticket
+
+https://painel.tomticket.com
+
+Senha: ivan.guiraldelli@informinas.com.br
+Usuário: informg@1991
+
+Dados de acesso dos técnicos do suporte:
+
+Logins:
+suporte.01@informinas.com.br Leonardo
+suporte.04@informinas.com.br Jackson
+suporte.05@informinas.com.br Iago
+suporte.07@informinas.com.br Miguel
+
+Senha padrão: 
+sup@2026#Informg
+
+
+===============
+lzt
+13/04/2026 - 04264313
+14/04/2026 - 05264415
+15/04/2026 - 06264519
+============
+Segue as senhas do usuário gerinformg do mês 04/2026:
+
+2026-04-13 - f361b67f
+2026-04-14 - 3099713d
+2026-04-15 - 143a1d93
+2026-04-16 - f0302238
+2026-04-17 - cd8dae5e
+2026-04-18 - f6585488
+2026-04-19 - d30a1847
+2026-04-20 - 4251e8be
+2026-04-21 - 52283655
+2026-04-22 - 3fd80f9c
+2026-04-23 - 7476472a
+2026-04-24 - 5b45b1e8
+2026-04-25 - 0ba6ece8
+2026-04-26 - e5cf5a51
+2026-04-27 - d696f987
+2026-04-28 - 0f2a48d7
+2026-04-29 - 005eedb1
+2026-04-30 - 2789eeef
+===================
